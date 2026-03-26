@@ -1,0 +1,14 @@
+C:\Users\Francheska Precioso\OneDrive\Desktop\InventorySystem\bin\Debug\net8.0\InventorySystem.exe
+C:\Users\Francheska Precioso\OneDrive\Desktop\InventorySystem\bin\Debug\net8.0\InventorySystem.deps.json
+C:\Users\Francheska Precioso\OneDrive\Desktop\InventorySystem\bin\Debug\net8.0\InventorySystem.runtimeconfig.json
+C:\Users\Francheska Precioso\OneDrive\Desktop\InventorySystem\bin\Debug\net8.0\InventorySystem.dll
+C:\Users\Francheska Precioso\OneDrive\Desktop\InventorySystem\bin\Debug\net8.0\InventorySystem.pdb
+C:\Users\Francheska Precioso\OneDrive\Desktop\InventorySystem\obj\Debug\net8.0\InventorySystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Francheska Precioso\OneDrive\Desktop\InventorySystem\obj\Debug\net8.0\InventorySystem.AssemblyInfoInputs.cache
+C:\Users\Francheska Precioso\OneDrive\Desktop\InventorySystem\obj\Debug\net8.0\InventorySystem.AssemblyInfo.cs
+C:\Users\Francheska Precioso\OneDrive\Desktop\InventorySystem\obj\Debug\net8.0\InventorySystem.csproj.CoreCompileInputs.cache
+C:\Users\Francheska Precioso\OneDrive\Desktop\InventorySystem\obj\Debug\net8.0\InventorySystem.dll
+C:\Users\Francheska Precioso\OneDrive\Desktop\InventorySystem\obj\Debug\net8.0\refint\InventorySystem.dll
+C:\Users\Francheska Precioso\OneDrive\Desktop\InventorySystem\obj\Debug\net8.0\InventorySystem.pdb
+C:\Users\Francheska Precioso\OneDrive\Desktop\InventorySystem\obj\Debug\net8.0\InventorySystem.genruntimeconfig.cache
+C:\Users\Francheska Precioso\OneDrive\Desktop\InventorySystem\obj\Debug\net8.0\ref\InventorySystem.dll
