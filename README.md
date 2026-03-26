@@ -45,14 +45,3 @@ InventorySystem/
 ├── Program.cs
 └── InventorySystem.csproj
 ```
-
-## OOP Concepts Used
-| Concept | Where Applied |
-|---|---|
-| Classes & Objects | All 5 models, Services, UI |
-| Constructors | Every model class |
-| Properties | Private backing fields with getters/setters |
-| Encapsulation | Private fields, public properties |
-| Access Modifiers | `private`, `public`, `static` throughout |
-| Methods | Services, UI helpers |
-| Exception Handling | All user inputs, all service operations |
